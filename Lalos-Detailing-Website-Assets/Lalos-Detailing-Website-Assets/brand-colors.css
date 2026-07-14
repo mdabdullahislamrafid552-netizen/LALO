@@ -1,0 +1,13 @@
+:root {
+  --brand-black: #050505;
+  --brand-black-soft: #090a0c;
+  --brand-charcoal: #111317;
+  --brand-panel: #17191e;
+  --brand-red: #e10613;
+  --brand-red-dark: #8e0010;
+  --brand-red-glow: rgb(225 6 19 / 30%);
+  --brand-white: #f5f5f2;
+  --brand-silver: #c7cbd1;
+  --brand-muted: #9b9da3;
+  --brand-border: #2a2d32;
+}
